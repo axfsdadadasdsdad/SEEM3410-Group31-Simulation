@@ -1,0 +1,14 @@
+{
+  "measurement_minutes": 120,
+  "replications": 201,
+  "first_seed": 34103100,
+  "order_triangular_minutes": [0.40, 0.75, 1.10],
+  "drink_triangular_minutes": [1.00, 2.00, 3.00],
+  "arrival_rates_per_hour": [15, 24, 36],
+  "sensitivity_cases": {
+    "prep_25pct_faster": {"drink_scale": 0.75},
+    "prep_25pct_slower": {"drink_scale": 1.25},
+    "order_25pct_slower": {"order_scale": 1.25},
+    "helper_50pct_slower": {"helper_scale": 1.50}
+  }
+}
